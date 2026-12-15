@@ -1,15 +1,24 @@
 # 蜗剧
 
-**版本：v1.0.2**
+**版本：v1.0.3**
 
 一个更干净的视频聚合客户端分支：更换了应用图标与品牌，移除了内置广告、反馈入口、播放页评论与对应官方客服，新增成人内容过滤，并对网络与组件做了安全加固。保留原有视频源与播放功能。
 
 ## 下载
 
-- [直接下载 APK（v1.0.2）](https://github.com/tongyipian12/woju-app/releases/download/v1.0.2/WoJu-v1.0.2.apk)
-- [Releases 页面](https://github.com/tongyipian12/woju-app/releases)
+- [国内镜像下载 APK（v1.0.3）](https://ghfast.top/https://github.com/tongyipian12/woju-app/releases/download/v1.0.3/WoJu-v1.0.3.apk)
+- [发布说明](https://github.com/tongyipian12/woju-app/releases)
 
 安装包使用本地密钥签名。手机里装过同一分支的旧改版可直接覆盖安装并保留数据；官方原版或其他改版可能因签名不同无法覆盖。
+
+## v1.0.3 内容
+
+- 下载链接切换到国内可用的 GitHub 镜像，二维码、复制文案和帮助中心入口均走镜像
+- 帮助中心不再显示明文网址，原来的链接位置显示为可点击的“点击下载”
+- 分享页标题更新为 V1.0.3
+- 保留 v1.0.2 的成人内容过滤、播放器去评论、去广告、安全加固和原有视频源
+
+说明：镜像由第三方服务提供；如下载失败，可在发布页选择 GitHub 直链。
 
 ## v1.0.2 内容
 
